@@ -1,0 +1,9 @@
+# Raw survey files stay out of the public repo (respondent privacy). Put them in data/raw/ locally.
+data/raw/*.csv
+data/processed/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+mlruns/
